@@ -93,10 +93,3 @@ A aprovação de cada parâmetro é determinada pela diferença entre o valor no
 O certificado somente recebe o status **APROVADO** quando todos os parâmetros são aprovados.
 
 ---
-
-## Projeto
-
-**Schulz S.A. — Sistema de Certificados de Calibração**
-
-Desenvolvido em Python | Automação de processos de calibração
-```
